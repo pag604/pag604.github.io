@@ -1,0 +1,87 @@
+body {
+    background: #202020;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    padding: 20px;
+}
+
+h1 {
+    margin-bottom: 20px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+/* Imagenes */
+.pokemon-img {
+    width: 140px;
+    height: 140px;
+    background: #111;
+    border-radius: 15px;
+    padding: 8px;
+    border: 2px solid #555;
+    object-fit: contain;
+    box-shadow: 0 0 10px #000;
+}
+
+/* Contenedor de selectores */
+.selector {
+    margin: 20px auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 80px;
+}
+
+/* Columna para cada Pokémon */
+.columna {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+
+/* Selects */
+select {
+    padding: 10px;
+    font-size: 16px;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+    background: #333;
+    color: white;
+    text-transform: capitalize;
+}
+
+/* Botón */
+button {
+    margin-top: 25px;
+    padding: 12px 25px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    background: #ffcc00;
+    border: none;
+    border-radius: 12px;
+    box-shadow: 0 0 8px #000;
+    transition: 0.2s;
+}
+
+button:hover {
+    background: #ffdd33;
+    transform: scale(1.05);
+}
+
+/* Resultado */
+#resultado {
+    margin-top: 30px;
+    font-size: 20px;
+    padding: 20px;
+    background: #111;
+    border-radius: 15px;
+    border: 2px solid #333;
+    width: 60%;
+    margin-left: auto;
+    margin-right: auto;
+    box-shadow: 0 0 10px #000;
+}
